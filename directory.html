@@ -1,0 +1,88 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Business directory | Five Points</title><meta name="description" content="Durham businesses worth knowing, searchable by name and category.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1F1B18;--paper:#FBF8F4;--cobalt:#2B4BFF;--lime:#C6F432;--orange:#FF752B;--muted:#5D5956;--line:#D8CCC0}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--paper);color:var(--ink);font-family:Manrope,system-ui,sans-serif}
+a{color:inherit}
+.fp-hd{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:1px solid var(--line)}
+.fp-hd .fp-in{max-width:1120px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:16px}
+.fp-brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Gloock,Georgia,serif;font-size:22px}
+.fp-brand img{width:34px;height:34px;border-radius:8px}
+.fp-nv{display:flex;gap:4px;margin-left:auto;align-items:center}
+.fp-nv a{text-decoration:none;font-weight:600;font-size:15px;padding:8px 12px;border-radius:8px}
+.fp-nv a:hover{background:#F1ECE6}
+.fp-nv a.fp-on{color:var(--cobalt)}
+.fp-nv a.fp-sub{background:var(--lime);color:var(--ink);margin-left:6px}
+.fp-nv a.fp-sub:hover{background:#b5e21f}
+.fp-hero{max-width:1120px;margin:0 auto;padding:56px 20px 20px}
+.fp-ey{color:var(--orange);font-weight:700;font-size:18px;letter-spacing:1px;margin:0 0 12px}
+.fp-hero h1{font-family:Gloock,Georgia,serif;font-weight:400;font-size:48px;line-height:1.15;margin:0 0 12px}
+.fp-lede{color:var(--muted);font-size:17px;line-height:1.5;margin:0;max-width:720px}
+.fp-wrap{max-width:1120px;margin:0 auto;padding:16px 20px 56px}
+.fp-band{background:var(--ink);color:#fff}
+.fp-band .fp-in{max-width:1120px;margin:0 auto;padding:48px 20px}
+.fp-band h2{font-family:Gloock,Georgia,serif;font-weight:400;font-size:32px;margin:0 0 10px}
+.fp-band p{margin:0;font-size:16px;line-height:1.5}
+.fp-band a{color:var(--lime);font-weight:700;text-decoration:none}
+.fp-ft{background:var(--ink);color:#FBF8F4;border-top:1px solid #3a3430}
+.fp-ft .fp-in{max-width:1120px;margin:0 auto;padding:28px 20px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;font-size:14px}
+.fp-ft .fp-tag{color:var(--lime);font-weight:600}
+.fp-ft nav{display:flex;gap:16px;flex-wrap:wrap}
+.fp-ft nav a{text-decoration:none;color:#FBF8F4}
+.fp-ft nav a:hover{color:var(--lime)}
+@media(max-width:700px){
+ .fp-hd .fp-in{flex-wrap:wrap;gap:8px;padding:10px 16px}
+ .fp-nv{margin-left:0;width:100%;overflow-x:auto}
+ .fp-nv a{padding:7px 10px;font-size:14px;white-space:nowrap}
+ .fp-nv a.fp-sub{margin-left:auto}
+ .fp-hero{padding:32px 16px 12px}
+ .fp-hero h1{font-size:36px}
+ .fp-wrap{padding:12px 16px 40px}
+ .fp-band .fp-in,.fp-ft .fp-in{padding-left:16px;padding-right:16px}
+}
+</style></head><body>
+<header class="fp-hd"><div class="fp-in"><a class="fp-brand" href="https://fivepointspicks.beehiiv.com"><img src="logo.png" alt="">Five Points</a>
+<nav class="fp-nv" aria-label="Main"><a href="calendar.html">Calendar</a><a href="events.html">All events</a><a href="directory.html" class="fp-on" aria-current="page">Directory</a><a class="fp-sub" href="https://fivepointspicks.beehiiv.com/subscribe">Subscribe</a></nav></div></header>
+<main><section class="fp-hero"><p class="fp-ey">BUSINESS DIRECTORY</p><h1>Durham businesses worth knowing.</h1><p class="fp-lede">Venues, shops, makers and the people behind them. Search by name, or tap a category to narrow it down.</p></section>
+<section class="fp-wrap"><style>
+#fpd{font-family:Manrope,system-ui,sans-serif;color:#1F1B18}
+#fpd *{box-sizing:border-box}
+#fpd .bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+#fpd input,#fpd select{font:inherit;font-size:15px;padding:10px 12px;border:1px solid #D8CCC0;border-radius:10px;background:#fff;color:#1F1B18}
+#fpd input{flex:1 1 220px}
+#fpd .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+#fpd .chip{font:inherit;font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;border:1px solid #D8CCC0;background:#fff;color:#1F1B18;cursor:pointer}
+#fpd .chip.on{background:#2B4BFF;border-color:#2B4BFF;color:#fff}
+#fpd .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+#fpd .card{background:#fff;border:1px solid #D8CCC0;border-radius:10px;padding:18px;display:flex;flex-direction:column;gap:6px}
+#fpd .nm{font-family:Gloock,Georgia,serif;font-size:20px;line-height:1.2;margin:0}
+#fpd .nm a{color:#1F1B18;text-decoration:none}#fpd .nm a:hover{color:#2B4BFF}
+#fpd .meta{font-size:13px;color:#5D5956}
+#fpd .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+#fpd .tag{font-size:12px;background:#F1ECE6;border-radius:999px;padding:3px 9px}
+#fpd .cnt{font-size:13px;color:#5D5956;margin-bottom:10px}
+</style><div id="fpd"><noscript>Turn on JavaScript to see the directory.</noscript></div><script>
+(function(){var D=[["Aloft Durham Downtown","","","345 Blackwell St, Durham, NC 27701",[],""],["American Tobacco Campus","Venue","Downtown","300 Blackwell St, Durham, NC",[],""],["Bell Durham","","","",["Arts, music and nightlife"],""],["Boxyard RTP","","","900 Park Offices Drive, Durham, NC 27713",["Food and drink"],""],["Carolina Theatre","Arts or culture","Downtown","309 W Morgan St, Durham, NC 27701",["Arts, music and nightlife"],""],["DPAC","Arts or culture","Downtown","123 Vivian St, Durham, NC 27701",["Arts, music and nightlife"],"https://www.dpacnc.com"],["DSSOLVR Durham","Bar or brewery","","630 Rigsbee Ave, Durham, NC 27701",["Food and drink"],""],["Duke Homestead","Arts or culture","","2828 Duke Homestead Rd, Durham, NC",["Kid and family"],""],["Duke University Chapel","Arts or culture","Duke campus","401 Chapel Drive, Durham, NC 27708",["Arts, music and nightlife"],""],["Durham Armory","Venue","Downtown","212 Foster St, Durham, NC 27701",[],""],["Durham Bulls Athletic Park","Venue","Downtown","409 Blackwell St, Durham, NC 27701",["Kid and family"],""],["Durham Central Park","Venue","Central Park District","501 Foster St, Durham, NC 27701",["Outdoors","Kid and family"],""],["Durham County Main Library","Venue","Downtown","300 N Roxboro St, Durham, NC 27701",["Kid and family","Free or under $20"],""],["Durham Fruit and Produce Company","Venue","","305 S Dillard St, Durham, NC",[],""],["Durham Marriott City Center","Venue","Downtown","201 Foster St, Durham, NC 27701",[],""],["Durham PT Clinic","Service","","3742 Durham Chapel Hill Blvd Suite A3, Durham, NC",["Wellness and sober-curious"],""],["Hayti Heritage Center","Arts or culture","","804 Old Fayetteville St, Durham, NC",["Black-owned"],""],["Horseshoe at Hub RTP","Venue","","500 Park Offices Dr, Durham, NC",["Outdoors"],""],["House of Creative Artists","","","",["Arts, music and nightlife"],""],["Il Laboratorio, The Cooking Lab by Melina's Fresh Pasta","Other","","3101 Guess Rd Unit E, Durham, NC 27705",["Food and drink"],""],["Jewish for Good","Other","","1937 W Cornwallis Rd, Durham, NC 27705",["Kid and family"],""],["Longleaf Animal Rescue","","","",["Pet-friendly"],""],["Mettlesome","","","800 Taylor St, Durham, NC 27701",["Arts, music and nightlife"],""],["Motorco Music Hall","Venue","Central Park District","723 Rigsbee Ave, Durham, NC 27701",["Arts, music and nightlife"],""],["Museum of Life and Science","Arts or culture","","433 W Murray Ave, Durham, NC 27704",["Kid and family"],"https://www.lifeandscience.org"],["Orchard Park","Venue","","1000 S Duke St, Durham, NC 27701",["Outdoors"],""],["Spruce Pine Lodge","Venue","","2235 Bahama Rd, Bahama, NC 27503",["Outdoors"],""],["Stanczyk's","Bar or brewery","","1007 W Main St, Durham, NC 27701",["Arts, music and nightlife"],""],["The Durham Hotel","Venue","Downtown","315 E Chapel Hill St, Durham, NC 27701",["Food and drink"],"https://www.thedurham.com"],["The Pinhook","Bar or brewery","Downtown","117 W Main St, Durham, NC 27701",["Arts, music and nightlife"],""],["The Rickhouse","Venue","Downtown","609 Foster St, Durham, NC 27701",[],""],["Triangle Dance Studios","","","2603 S Miami Blvd, Durham, NC 27703",["Arts, music and nightlife"],""],["Weldon Mills Distillery","Bar or brewery","","300 E Main St, Durham, NC 27701",["Food and drink"],""]];var root=document.getElementById('fpd');var q='',cat='',sort='az';
+var cats=[];D.forEach(function(d){d[4].forEach(function(c){if(cats.indexOf(c)<0)cats.push(c)})});cats.sort();
+function e(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+root.innerHTML='<div class="bar"><input type="search" placeholder="Search businesses" aria-label="Search businesses"><select aria-label="Sort"><option value="az">Name, A to Z</option><option value="za">Name, Z to A</option><option value="hood">Neighborhood</option><option value="type">Type</option></select></div><div class="chips"></div><div class="cnt"></div><div class="grid"></div>';
+var chips=root.querySelector('.chips');chips.innerHTML='<button class="chip on" data-c="">All</button>'+cats.map(function(c){return '<button class="chip" data-c="'+e(c)+'">'+e(c)+'</button>'}).join('');
+chips.onclick=function(ev){var b=ev.target.closest('.chip');if(!b)return;cat=b.getAttribute('data-c');[].forEach.call(chips.children,function(x){x.classList.toggle('on',x===b)});draw()};
+root.querySelector('input').oninput=function(ev){q=ev.target.value.toLowerCase();draw()};
+root.querySelector('select').onchange=function(ev){sort=ev.target.value;draw()};
+function draw(){var L=D.filter(function(d){return(!cat||d[4].indexOf(cat)>=0)&&(!q||d.join(' ').toLowerCase().indexOf(q)>=0)});
+var k={az:0,za:0,hood:2,type:1}[sort];L.sort(function(a,b){var x=(a[k]||'~').localeCompare(b[k]||'~');if(!x)x=a[0].localeCompare(b[0]);return sort=='za'?-x:x});
+root.querySelector('.cnt').textContent=L.length+(L.length==1?' business':' businesses');
+root.querySelector('.grid').innerHTML=L.map(function(d){var n=d[5]?'<a href="'+e(d[5])+'" target="_blank" rel="noopener">'+e(d[0])+' \u2197</a>':e(d[0]);
+var m=[d[1],d[2]].filter(Boolean).join(' \u00b7 ');
+return '<div class="card"><h3 class="nm">'+n+'</h3>'+(m?'<div class="meta">'+e(m)+'</div>':'')+(d[3]?'<div class="meta">'+e(d[3])+'</div>':'')+(d[4].length?'<div class="tags">'+d[4].map(function(t){return '<span class="tag">'+e(t)+'</span>'}).join('')+'</div>':'')+'</div>'}).join('')}
+draw()})();
+</script></section>
+<section class="fp-band"><div class="fp-in"><h2>Own a Durham business?</h2><p>Getting listed is free. Tell us about it and we&#x27;ll add it to the directory. <a href="https://airtable.com/appgg8uDQJrP5DFVl/pagoENAWXQErr8UHy/form" target="_blank" rel="noopener">Add your business →</a></p></div></section></main>
+<footer class="fp-ft"><div class="fp-in"><div><span class="fp-tag">The Point Is Durham.</span> Five Points, every Thursday morning.</div>
+<nav aria-label="Footer"><a href="https://fivepointspicks.beehiiv.com">Newsletter</a><a href="https://fivepointspicks.beehiiv.com/subscribe">Subscribe</a><a href="https://www.instagram.com/fivepoints.picks" target="_blank" rel="noopener">Instagram</a><a href="https://www.threads.com/@fivepoints.picks" target="_blank" rel="noopener">Threads</a><a href="https://www.tiktok.com/@fivepointspicks" target="_blank" rel="noopener">TikTok</a></nav></div></footer>
+</body></html>
