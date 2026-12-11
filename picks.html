@@ -1,0 +1,97 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Five Picks | Five Points</title><meta name="description" content="This weekend's five Durham picks from Five Points.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1F1B18;--paper:#FBF8F4;--cobalt:#2B4BFF;--lime:#C6F432;--orange:#FF752B;--muted:#5D5956;--line:#D8CCC0}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--paper);color:var(--ink);font-family:Manrope,system-ui,sans-serif}
+a{color:inherit}
+.fp-hd{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:1px solid var(--line)}
+.fp-hd .fp-in{max-width:1120px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:16px}
+.fp-brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Gloock,Georgia,serif;font-size:22px}
+.fp-brand img{width:34px;height:34px;border-radius:8px}
+.fp-nv{display:flex;gap:4px;margin-left:auto;align-items:center}
+.fp-nv a{text-decoration:none;font-weight:600;font-size:15px;padding:8px 12px;border-radius:8px}
+.fp-nv a:hover{background:#F1ECE6}
+.fp-nv a.fp-on{color:var(--cobalt)}
+.fp-nv a.fp-sub{background:var(--lime);color:var(--ink);margin-left:6px}
+.fp-nv a.fp-sub:hover{background:#b5e21f}
+.fp-hero{max-width:1120px;margin:0 auto;padding:56px 20px 20px}
+.fp-ey{color:var(--orange);font-weight:700;font-size:18px;letter-spacing:1px;margin:0 0 12px}
+.fp-hero h1{font-family:Gloock,Georgia,serif;font-weight:400;font-size:48px;line-height:1.15;margin:0 0 12px}
+.fp-lede{color:var(--muted);font-size:17px;line-height:1.5;margin:0;max-width:720px}
+.fp-wrap{max-width:1120px;margin:0 auto;padding:16px 20px 56px}
+.fp-band{background:var(--ink);color:#fff}
+.fp-band .fp-in{max-width:1120px;margin:0 auto;padding:48px 20px}
+.fp-band h2{font-family:Gloock,Georgia,serif;font-weight:400;font-size:32px;margin:0 0 10px}
+.fp-band p{margin:0;font-size:16px;line-height:1.5}
+.fp-band a{color:var(--lime);font-weight:700;text-decoration:none}
+.fp-ft{background:var(--ink);color:#FBF8F4;border-top:1px solid #3a3430}
+.fp-ft .fp-in{max-width:1120px;margin:0 auto;padding:28px 20px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;font-size:14px}
+.fp-ft .fp-tag{color:var(--lime);font-weight:600}
+.fp-ft nav{display:flex;gap:16px;flex-wrap:wrap}
+.fp-ft nav a{text-decoration:none;color:#FBF8F4}
+.fp-ft nav a:hover{color:var(--lime)}
+@media(max-width:700px){
+ .fp-hd .fp-in{flex-wrap:wrap;gap:8px;padding:10px 16px}
+ .fp-nv{margin-left:0;width:100%;overflow-x:auto}
+ .fp-nv a{padding:7px 10px;font-size:14px;white-space:nowrap}
+ .fp-nv a.fp-sub{margin-left:auto}
+ .fp-hero{padding:32px 16px 12px}
+ .fp-hero h1{font-size:36px}
+ .fp-wrap{padding:12px 16px 40px}
+ .fp-band .fp-in,.fp-ft .fp-in{padding-left:16px;padding-right:16px}
+}
+
+#fpp{font-family:Manrope,system-ui,sans-serif;color:var(--ink)}
+#fpp .more{margin:22px 0 0;font-weight:700}#fpp .more a{color:var(--cobalt);text-decoration:none}
+#fpp .wk{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+#fpp .wk button{font:inherit;font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+#fpp .wk button.on{background:var(--cobalt);border-color:var(--cobalt);color:#fff}
+#fpp .list{display:grid;gap:14px}
+#fpp .pk{background:#fff;border:1px solid var(--line);border-radius:10px;padding:22px;display:grid;grid-template-columns:64px 1fr;gap:4px 18px}
+#fpp .no{font-family:Gloock,Georgia,serif;font-size:36px;line-height:1;color:var(--cobalt);grid-row:span 6}
+#fpp h2{font-family:Gloock,Georgia,serif;font-weight:400;font-size:26px;line-height:1.2;margin:0}
+#fpp h2 a{text-decoration:none}#fpp h2 a:hover{color:var(--cobalt)}
+#fpp .by{color:var(--muted);font-size:15px;margin:0}
+#fpp .when{font-weight:700;font-size:15px;margin:6px 0 0}
+#fpp .where{font-size:14px;color:var(--muted);margin:0}
+#fpp .where a{color:var(--muted)}
+#fpp .note{font-size:15px;line-height:1.5;margin:4px 0 0}
+#fpp .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+#fpp .acts a{font-size:13px;font-weight:600;text-decoration:none;padding:6px 12px;border-radius:999px;background:#F1ECE6}
+#fpp .acts a:hover{background:var(--lime)}
+#fpp .pr{display:inline-block;font-size:12px;font-weight:700;background:var(--lime);border-radius:999px;padding:2px 9px;margin-left:6px;vertical-align:2px}
+@media(max-width:700px){#fpp .pk{grid-template-columns:44px 1fr;padding:16px;gap:4px 12px}#fpp .no{font-size:28px}#fpp h2{font-size:22px}}
+</style></head><body>
+<header class="fp-hd"><div class="fp-in"><a class="fp-brand" href="https://fivepointspicks.beehiiv.com"><img src="logo.png" alt="">Five Points</a>
+<nav class="fp-nv" aria-label="Main"><a href="picks.html" class="fp-on" aria-current="page">Five Picks</a><a href="calendar.html">Calendar</a><a href="events.html">All events</a><a href="directory.html">Directory</a><a class="fp-sub" href="https://fivepointspicks.beehiiv.com/subscribe">Subscribe</a></nav></div></header>
+<main><section class="fp-hero"><p class="fp-ey" id="fpp-ey">FIVE PICKS</p><h1>Your weekend in Durham, curated.</h1><p class="fp-lede">Five things worth leaving the house for, picked by our editors. Local events, good company, a brighter weekend.</p></section>
+<section class="fp-wrap"><div id="fpp"><noscript>Turn on JavaScript to see the picks.</noscript></div></section>
+<section class="fp-band"><div class="fp-in"><h2>Want more than five?</h2><p>Every public Durham event we can find is on the full calendar. <a href="calendar.html">See the full calendar →</a></p></div></section></main>
+<footer class="fp-ft"><div class="fp-in"><div><span class="fp-tag">The Point Is Durham.</span> Five Points, every Thursday morning.</div>
+<nav aria-label="Footer"><a href="https://fivepointspicks.beehiiv.com">Newsletter</a><a href="https://fivepointspicks.beehiiv.com/subscribe">Subscribe</a><a href="https://www.instagram.com/fivepoints.picks" target="_blank" rel="noopener">Instagram</a><a href="https://www.threads.com/@fivepoints.picks" target="_blank" rel="noopener">Threads</a><a href="https://www.tiktok.com/@fivepointspicks" target="_blank" rel="noopener">TikTok</a></nav></div></footer>
+<script src="picks-data.js"></script>
+<script>
+(function(){
+var root=document.getElementById('fpp'),cur=0;
+function e(s){return String(s||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function z(s){return s.replace(/[-:]/g,'')+'00'}
+function plus2(s){var d=new Date(s+':00Z');d.setUTCHours(d.getUTCHours()+2);return d.toISOString().slice(0,16)}
+function gcal(p,t){return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(p.title)+'&dates='+z(t.start)+'/'+z(t.end||plus2(t.start))+'&ctz=America/New_York&location='+encodeURIComponent(p.venue+', '+p.address)+'&details='+encodeURIComponent(p.note+(p.link?'\n'+p.link:'')+'\nPicked by Five Points')}
+function map(p){return 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(p.venue+', '+p.address)}
+function draw(){
+ var w=WEEKS[cur],h='';
+ document.getElementById('fpp-ey').textContent='FIVE PICKS · DURHAM · '+w.label.toUpperCase();
+h+='<div class="list">'+w.picks.map(function(p,i){
+  var t=p.link?'<a href="'+e(p.link)+'" target="_blank" rel="noopener">'+e(p.title)+' ↗</a>':e(p.title);
+  var cal=p.times.map(function(x){return '<a href="'+e(gcal(p,x))+'" target="_blank" rel="noopener">+ Add '+(p.times.length>1?e(x.label):'to calendar')+'</a>'}).join('');
+  return '<article class="pk"><div class="no">0'+(i+1)+'</div><h2>'+t+'</h2><p class="by">'+e(p.by)+'</p><p class="when">'+e(p.when)+(p.price?'<span class="pr">'+e(p.price)+'</span>':'')+'</p><p class="where"><a href="'+e(map(p))+'" target="_blank" rel="noopener">'+e(p.venue)+(p.address?', '+e(p.address):'')+'</a></p>'+(p.note?'<p class="note">'+e(p.note)+'</p>':'')+'<div class="acts">'+cal+'</div></article>'}).join('')+'</div>';
+ root.innerHTML=h+'<p class="more"><a href="past-picks.html">See all past picks →</a></p>';
+}
+draw();
+})();
+</script>
+</body></html>
